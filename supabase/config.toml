@@ -1,0 +1,13 @@
+project_id = "mgcimoyzdzxjgntegtbk"
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.activate-account]
+verify_jwt = false
+
+[functions.get-checkout-session]
+verify_jwt = false
+
+[functions.sendlane-subscribe]
+verify_jwt = false
